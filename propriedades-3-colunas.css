@@ -1,0 +1,61 @@
+/* ================= FONTES =========================================================================================================================================================================================== */
+body {
+color: red;                  /* Cor do texto */                  font-family: Arial, sans-serif;     /* Família da fonte */                font-size: 16px;                /* Tamanho da fonte */
+font-weight: bold;           /* Peso (negrito) */                font-style: italic;                  /* Estilo da fonte */                 font-variant: small-caps;       /* Variante da fonte */
+line-height: 1.5;            /* Altura da linha */               letter-spacing: 2px;                 /* Espaçamento entre letras */        word-spacing: 4px;               /* Espaçamento entre palavras */
+text-align: center;          /* Alinhamento do texto */          text-transform: uppercase;           /* Caixa alta, baixa, etc */          text-decoration: underline;      /* Sublinhado, linha */
+text-indent: 20px;           /* Recuo da primeira linha */       text-overflow: ellipsis;             /* “...” quando excede */             white-space: nowrap;             /* Impede quebra de linha */
+
+/* ================= BOX MODEL =========================================================================================================================================================================================== */ 
+
+width: 200px;                /* Largura */                       height: 200px;                       /* Altura */                          min-width: 100px;                /* Largura mínima */
+max-width: 300px;            /* Largura máxima */                min-height: 100px;                   /* Altura mínima */                    max-height: 300px;               /* Altura máxima */
+margin: 20px;                /* Margem externa */                padding: 20px;                       /* Espaço interno */                  border: 2px solid #000;          /* Borda */
+border-radius: 10px;         /* Arredondar cantos */             box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* Sombra da caixa */             outline: 2px dashed red;          /* Borda externa (outline) */
+
+/* ================= POSICIONAMENTO =========================================================================================================================================================================================== */
+
+position: relative;          /* Tipo de posicionamento */        top: 10px;                           /* Distância do topo */               left: 10px;                       /* Distância da esquerda */
+z-index: 10;                 /* Camada acima/abaixo */           display: block;                      /* Exibição do elemento */            overflow: hidden;                 /* Oculta conteúdo excedente */
+float: left;                 /* Flutuar */                       clear: both;                         /* Impede flutuação */                visibility: visible;              /* Mostrar / ocultar */
+
+/* ================= BACKGROUND =========================================================================================================================================================================================== */
+
+background: #eee;            /* Fundo completo */                background-color: #ccc;              /* Cor do fundo */                    background-image: url(img.jpg);  /* Imagem de fundo */
+background-size: cover;      /* Ajuste da imagem */              background-repeat: no-repeat;        /* Repetição */                       background-position: center;      /* Posição da imagem */
+background-attachment: fixed;/* Fixa na tela */                  opacity: 0.8;                        /* Transparência */                   filter: blur(2px);                /* Filtros visuais */
+
+/* ================= FLEXBOX =========================================================================================================================================================================================== */
+
+display: flex;               /* Ativa flexbox */                 flex-direction: row;                 /* Direção dos itens */               flex-wrap: wrap;                  /* Quebra de linha */
+justify-content: center;     /* Alinhamento principal */         align-items: center;                 /* Alinhamento no eixo cruzado */     gap: 10px;                        /* Espaço entre itens */
+flex-grow: 1;                /* Cresce */                        flex-shrink: 1;                      /* Encolhe */                          flex-basis: 100px;                /* Tamanho base */
+
+/* ================= GRID =========================================================================================================================================================================================== */
+
+display: grid;               /* Ativa grid */                    grid-template-columns: 1fr 1fr;      /* Colunas */                         grid-template-rows: auto auto;    /* Linhas */
+grid-column: 1 / 3;          /* Abrange colunas */               grid-row: 1 / 2;                     /* Abrange linhas */                   gap: 10px;                        /* Espaçamento */
+
+/* ================= LISTAS =========================================================================================================================================================================================== */
+
+list-style-type: square;     /* Tipo do marcador */              list-style-position: inside;         /* Marcador dentro */                  list-style-image: url(icon.png);  /* Imagem no marcador */
+
+/* ================= MÍDIA ================= ==========================================================================================================================================================================*/
+
+object-fit: cover;           /* Ajuste da mídia */               object-position: center;             /* Posição da mídia */                 opacity: 0.8;                     /* Transparência */
+
+/* ================= TRANSIÇÕES & ANIMAÇÕES =========================================================================================================================================================================== */
+
+transition: all 0.3s ease;   /* Transição completa */            transition-duration: 0.3s;           /* Duração */                          transition-property: all;         /* O que transiciona */
+animation: girar 2s infinite linear; /* Ativa animação */       transform: rotate(0deg);             /* Mantido para coerência */           cursor: pointer;                  /* Cursor ao passar */
+
+@keyframes girar {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+/* ================= OUTRAS =========================================================================================================================================================================================== */
+
+clip-path: circle(50%);      /* Recorte de formas */             transform: scale(1.2);               /* Transformações */                   user-select: none;                /* Impede seleção de texto */
+pointer-events: none;        /* Ignora cliques */                filter: brightness(1.2);             /* Filtro adicional */                 visibility: visible;              /* Visibilidade */
+}

@@ -1,0 +1,12 @@
+body { 
+    background-color: darkgrey;
+}
+
+h1 {
+    font-size: larger;
+    color: rgba(236, 71, 71, 0.442);
+}
+
+p { 
+    color: rgb(9, 138, 143);
+}
